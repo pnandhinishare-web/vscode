@@ -1,0 +1,34 @@
+<page linkname = "summary_dashboard" displayname = "Summary Dashboard"/>
+<content>
+<zml>
+  <layout>
+    <row>
+      <column width='25%'>
+        <file name:Total_Employees_Panel.ds/>
+      </column>
+      <column width='25%'>
+        <file name:Total_Stock_Panel.ds/>
+      </column>
+      <column width='25%'>
+        <file name:Pending_Collections_Panel.ds/>
+      </column>
+      <column width='25%'>
+        <file name:Collected_Gifts_Panel.ds/>
+      </column>
+    </row>
+    <row>
+      <column width='50%'>
+        <file name:Allocations_By_Status_Chart.ds/>
+      </column>
+      <column width='50%'>
+        <file name:Stock_By_Category_Chart.ds/>
+      </column>
+    </row>
+    <row>
+      <column width='100%'>
+        <file name:Recent_Allocations_Report.ds/>
+      </column>
+    </row>
+  </layout>
+</zml>
+</content>
