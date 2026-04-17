@@ -1,0 +1,1 @@
+<report elementName='Report' title='All Closed Leads' appLinkName='thisapp' linkName='Sheet1_Report' criteriaString='Opportunity_Stage == &quot;Closed Lost&quot; || Opportunity_Stage == &quot;Closed Won&quot;' iszreport='false' zc_Footer='false' heightType='auto' heightValue='700' />

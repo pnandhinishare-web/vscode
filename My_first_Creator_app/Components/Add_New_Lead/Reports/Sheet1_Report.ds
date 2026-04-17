@@ -1,0 +1,93 @@
+list Sheet1_Report
+{
+
+			displayName = "All Leads View"
+			show all rows from Add_New_Lead    
+			(
+				Customer_Name  as "Customer Name"
+	 			(
+	      			displayformat = [first_name+""+prefix+""+last_name+""+suffix]
+					width = 159px
+	 			)
+				Contact_Date as "Contact Date"
+				(
+					width = 145px
+				)
+				Interaction_Type as "Interaction Type"
+				(
+					width = 161px
+				)
+				Opportunity_Stage as "Opportunity Stage"
+				(
+					width = 177px
+				)
+				Deal_Value as "Deal Value ($)"
+				(
+					width = 134px
+				)
+				Issue_Category as "Issue Category"
+				(
+					width = 151px
+				)
+				Ticket_Status as "Ticket Status"
+				(
+					width = 128px
+				)
+				Account_Manager  as "Account Manager"
+	 			(
+	      			displayformat = [first_name+""+prefix+""+last_name+""+suffix]
+					width = 161px
+	 			)
+				Last_Purchase_Date as "Last Purchase Date"
+				(
+					width = 190px
+				)
+				Product_Interest as "Product Interest"
+				(
+					width = 160px
+				)
+				Notes
+				(
+					width = 275px
+				)
+			)
+			filters
+			(
+				Opportunity_Stage
+				"Closed Leads"  :  Opportunity_Stage == "Closed Lost" || Opportunity_Stage == "Closed Won"
+			)
+			conditional formatting
+			(
+				"Closed Won"
+				{
+				condition = (Opportunity_Stage == "Closed Won")
+				fields = [Opportunity_Stage]
+				format = "color:#ffffff;background-color:#1bbc9b;"
+				}
+				"Closed Lost"
+				{
+				condition = (Opportunity_Stage == "Closed Lost")
+				fields = [Opportunity_Stage]
+				format = "color:#ffffff;background-color:#e84c3d;"
+				}
+				"Discovery"
+				{
+				condition = (Opportunity_Stage == "Discovery")
+				fields = [Opportunity_Stage]
+				format = "color:#ffffff;background-color:#3598db;"
+				}
+				"Negotiation"
+				{
+				condition = (Opportunity_Stage == "Negotiation")
+				fields = [Opportunity_Stage]
+				format = "color:#ffffff;background-color:#107c91;"
+				}
+				"Proposal"
+				{
+				condition = (Opportunity_Stage == "Proposal")
+				fields = [Opportunity_Stage]
+				format = "color:##000000;background-color:#f1c40f;"
+				}
+			)
+		
+}

@@ -1,0 +1,9 @@
+forms
+{
+
+			form Add_New_Lead
+			{
+				label placement = left
+			}
+		
+}

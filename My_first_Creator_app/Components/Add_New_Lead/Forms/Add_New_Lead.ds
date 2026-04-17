@@ -1,0 +1,211 @@
+form Add_New_Lead
+{
+
+			displayname = "Add New Lead"
+			success message = "Data Added Successfully!"
+			Notes1
+			(
+				type = section
+				displayname = "Notes"
+	 			row = 1
+	 			column = 0   
+				width = medium
+			)
+			plain
+			(
+    			type = plaintext
+				value = "<p style=\"margin: 0px 0px 0pt; line-height: 1.2; text-align: left; direction: ltr\" class=\"zw-paragraph heading0\"><span class=\"colour\" style=\"color: rgb(0, 0, 0)\"><span class=\"font\" style=\"font-family: Lato\"><span class=\"size\" style=\"font-size: 12pt; vertical-align: baseline; font-weight: 400\">💡 </span><span class=\"size\" style=\"font-size: 12pt; font-weight: 600; vertical-align: baseline\">Creator tip:</span><span class=\"size\" style=\"font-size: 12pt; vertical-align: baseline; font-weight: 400\"> Use this sample form to capture data. Below is an example of how it may look.</span></span></span><br /></p><p style=\"margin: 0px 0px 0pt; line-height: 1.2; text-align: left; direction: ltr\" class=\"zw-paragraph heading0\"><br /></p><div><span class=\"colour\" style=\"color: rgb(0, 0, 0)\"><span class=\"font\" style=\"font-family: Lato\"><span class=\"size\" style=\"font-size: 12pt; vertical-align: baseline; font-weight: 400\">Feel free to tweak things via the </span></span></span><span class=\"colour\" style=\"color: rgb(0, 0, 0)\"><span class=\"font\" style=\"font-family: Lato\"><span class=\"size\" style=\"font-size: 12pt; vertical-align: baseline; font-weight: 400\">form builder. Every form submission is recorded in a </span></span></span><span class=\"colour\" style=\"color: rgb(0, 0, 0)\"><span class=\"font\" style=\"font-family: Lato\"><span class=\"size\" style=\"font-size: 12pt; vertical-align: baseline; font-weight: 400\">r</span></span></span><span class=\"colour\" style=\"color: rgb(0, 0, 0)\"><span class=\"font\" style=\"font-family: Lato\"><span class=\"size\" style=\"font-size: 12pt; vertical-align: baseline; font-weight: 400\">eport and can be visuali</span></span></span><span class=\"colour\" style=\"color: rgb(0, 0, 0)\"><span class=\"font\" style=\"font-family: Lato\"><span class=\"size\" style=\"font-size: 12pt; vertical-align: baseline; font-weight: 400\">z</span></span></span><span class=\"colour\" style=\"color: rgb(0, 0, 0)\"><span class=\"font\" style=\"font-family: Lato\"><span class=\"size\" style=\"font-size: 12pt; vertical-align: baseline; font-weight: 400\">ed.</span></span></span><br /></div><p style=\"margin: 0px 0px 0pt; line-height: 1.2; text-align: left; direction: ltr\" class=\"zw-paragraph heading0\"><span class=\"EOP\">&nbsp;</span><br /></p><div><span class=\"highlight\" style=\"background-color: rgba(0, 0, 0, 0)\"><span class=\"colour\" style=\"color: rgb(0, 0, 0)\"><span class=\"font\" style=\"font-family: Lato\"><span class=\"size\" style=\"font-size: 12pt; font-variant: normal; text-decoration: none; letter-spacing: 0pt; font-weight: 400; vertical-align: baseline; font-style: normal\">Note: If you're capturing sensitive data via a field, take a look at the field's properties to make </span></span></span></span><span class=\"highlight\" style=\"background-color: rgba(0, 0, 0, 0)\"><span class=\"colour\" style=\"color: rgb(0, 0, 0)\"><span class=\"font\" style=\"font-family: Lato\"><span class=\"size\" style=\"font-size: 12pt; vertical-align: baseline; font-weight: 400; font-style: normal; font-variant: normal; text-decoration: none; letter-spacing: 0pt\">sure </span></span></span></span><span class=\"highlight\" style=\"background-color: rgba(0, 0, 0, 0)\"><span class=\"colour\" style=\"color: rgb(0, 0, 0)\"><span class=\"font\" style=\"font-family: Lato\"><span class=\"size\" style=\"font-size: 12pt; font-variant: normal; text-decoration: none; letter-spacing: 0pt; font-weight: 400; vertical-align: baseline; font-style: normal\">it</span></span></span></span><span class=\"highlight\" style=\"background-color: rgba(0, 0, 0, 0)\"><span class=\"colour\" style=\"color: rgb(0, 0, 0)\"><span class=\"font\" style=\"font-family: Lato\"><span class=\"size\" style=\"font-size: 12pt; vertical-align: baseline; font-weight: 400; font-style: normal; font-variant: normal; text-decoration: none; letter-spacing: 0pt\">'s</span></span></span></span><span class=\"highlight\" style=\"background-color: rgba(0, 0, 0, 0)\"><span class=\"colour\" style=\"color: rgb(0, 0, 0)\"><span class=\"font\" style=\"font-family: Lato\"><span class=\"size\" style=\"font-size: 12pt; font-variant: normal; text-decoration: none; letter-spacing: 0pt; font-weight: 400; vertical-align: baseline; font-style: normal\"> secured.</span></span></span></span><br /></div>"
+	 			row = 1
+	 			column = 1   
+				width = medium
+			)
+			Add_New1
+			(
+				type = section
+				displayname = "Add New"
+				visibility = true
+	 			row = 2
+	 			column = 0   
+				width = medium
+			)
+			Customer_Name
+			(
+    			type = name
+				displayname = "Customer Name"
+     			prefix
+     			(
+	     			 type = prefix
+	     			 displayname ="Prefix"
+	     			 visibility = false
+	     			 value = {"Mr.","Mrs.","Ms."}
+     			) 
+     			first_name
+     			(
+	     			 type = first_name
+	     			 displayname ="First Name"
+     			) 
+     			last_name
+     			(
+	     			 type = last_name
+	     			 displayname ="Last Name"
+	     			 visibility = false
+     			) 
+     			suffix
+     			(
+	     			 type = suffix
+	     			 displayname ="Suffix"
+	     			 visibility = false
+     			) 
+	 			row = 2
+	 			column = 1   
+				width = medium
+				personal data = true
+			)
+			Contact_Date
+			(
+    			type = date
+				displayname = "Contact Date"
+				alloweddays = 0,1,2,3,4,5,6
+	 			row = 2
+	 			column = 1   
+				width = medium
+			)
+			Interaction_Type
+			(
+				type = radiobuttons
+				displayname = "Interaction Type"
+				values = {"Email","Meeting","Phone Call"}
+				others option = true
+	 			row = 2
+	 			column = 1   
+				width = medium
+			)
+			Opportunity_Stage
+			(
+				type = picklist
+				displayname = "Opportunity Stage"
+				values = {"Closed Lost","Closed Won","Discovery","Needs Analysis","Negotiation","Proposal","Qualification"}
+				others option = true
+	 			row = 2
+	 			column = 1   
+				width = medium
+			)
+			Deal_Value
+			(
+				type = picklist
+				displayname = "Deal Value ($)"
+				values = {"10000","11000","12000","14000","15000","3000","4000","5000","6500","7000","8000","9500"}
+				others option = true
+	 			row = 2
+	 			column = 1   
+				width = medium
+			)
+			Issue_Category
+			(
+				type = picklist
+				displayname = "Issue Category"
+				values = {"-","Account Query","Billing Query","Integration Issue","Product Issue","Service Outage","Shipping Delay","Technical Support","User Experience"}
+				others option = true
+	 			row = 2
+	 			column = 1   
+				width = medium
+			)
+			Ticket_Status
+			(
+				type = picklist
+				displayname = "Ticket Status"
+				values = {"-","In Progress","Open","Resolved"}
+				others option = true
+	 			row = 2
+	 			column = 1   
+				width = medium
+			)
+			Account_Manager
+			(
+    			type = name
+				displayname = "Account Manager"
+     			prefix
+     			(
+	     			 type = prefix
+	     			 displayname ="Prefix"
+	     			 visibility = false
+	     			 value = {"Mr.","Mrs.","Ms."}
+     			) 
+     			first_name
+     			(
+	     			 type = first_name
+	     			 displayname ="First Name"
+     			) 
+     			last_name
+     			(
+	     			 type = last_name
+	     			 displayname ="Last Name"
+	     			 visibility = false
+     			) 
+     			suffix
+     			(
+	     			 type = suffix
+	     			 displayname ="Suffix"
+	     			 visibility = false
+     			) 
+	 			row = 2
+	 			column = 1   
+				width = medium
+				personal data = true
+			)
+			Last_Purchase_Date
+			(
+    			type = date
+				displayname = "Last Purchase Date"
+				alloweddays = 0,1,2,3,4,5,6
+	 			row = 2
+	 			column = 1   
+				width = medium
+			)
+			Product_Interest
+			(
+    			type = text
+				displayname = "Product Interest"
+	 			row = 2
+	 			column = 1   
+				width = medium
+			)
+			Notes
+			(
+    			type = text
+	 			row = 2
+	 			column = 1   
+				width = medium
+			)
+	
+			actions
+			{
+				on add
+				{
+					submit
+					(
+   						type = submit
+   						displayname = "Submit"
+					)
+					reset
+					(
+   						type = reset
+   						displayname = "Reset"
+					)
+				}
+				on edit
+				{
+					update
+					(
+   						type = submit
+   						displayname = "Update"
+					)
+					cancel
+					(
+   						type = cancel
+   						displayname = "Cancel"
+					)
+				}
+			}
+		
+}

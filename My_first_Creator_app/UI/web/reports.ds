@@ -1,0 +1,197 @@
+reports
+{
+
+			report All_Leads_Status
+			{
+				quickview
+				(
+					layout
+					(
+		 				type = 2
+						datablock1
+						(
+							layout type = 4
+							fields
+							(
+								Customer_Name as "Customer Name"
+								Product_Interest as "Product Interest"
+								Contact_Date as "Contact Date"
+								Interaction_Type as "Interaction Type"
+								Account_Manager as "Account Manager"
+							)
+						)
+					)
+					menu
+    				(
+    	 				header
+    	 				(
+    		 				Edit 
+    		 				Duplicate 
+    		 				Delete 
+    		 				Add 
+    		 				Print 
+    		 				Import 
+    		 				Export 
+    	 				)
+						record
+						(
+							Edit   	   
+							Duplicate   	   
+							Print   	   
+							Delete   	   
+    					)
+    				)
+    				action
+    				(
+						on click
+						(
+							View Record   	   
+    					)
+						on right click
+						(
+							Edit   	   
+							Delete   	   
+							Duplicate   	   
+							Print   	   
+							View Record   	   
+    					)
+     				)
+				)
+
+				detailview
+				(
+					layout
+					(
+		 				type = 1
+						datablock1
+						(
+							layout type = -2
+							fields
+							(
+								Customer_Name as "Customer Name"
+								Contact_Date as "Contact Date"
+								Interaction_Type as "Interaction Type"
+								Opportunity_Stage as "Opportunity Stage"
+								Deal_Value as "Deal Value ($)"
+								Issue_Category as "Issue Category"
+								Ticket_Status as "Ticket Status"
+								Account_Manager as "Account Manager"
+								Last_Purchase_Date as "Last Purchase Date"
+								Product_Interest as "Product Interest"
+								Notes
+							)
+						)
+					)
+					menu
+    				(
+    	 				header
+    	 				(
+    		 				Edit 
+    		 				Duplicate 
+    		 				Print 
+    		 				Delete 
+    	 				)
+    				)
+				)
+			}
+			report Sheet1_Report
+			{
+				quickview
+				(
+					layout
+					(
+		 				type = -4
+						datablock1
+						(
+							layout type = -4
+							fields
+							(
+								Opportunity_Stage as "Opportunity Stage"
+								Customer_Name as "Customer Name"
+								Contact_Date as "Contact Date"
+								Interaction_Type as "Interaction Type"
+								Deal_Value as "Deal Value ($)"
+								Issue_Category as "Issue Category"
+								Ticket_Status as "Ticket Status"
+								Account_Manager as "Account Manager"
+								Last_Purchase_Date as "Last Purchase Date"
+								Product_Interest as "Product Interest"
+								Notes
+							)
+						)
+					)
+					menu
+    				(
+    	 				header
+    	 				(
+    		 				Edit 
+    		 				Duplicate 
+    		 				Delete 
+    		 				Add 
+    		 				Print 
+    		 				Import 
+    		 				Export 
+    	 				)
+						record
+						(
+							Edit   	   
+							Duplicate   	   
+							Print   	   
+							Delete   	   
+    					)
+    				)
+    				action
+    				(
+						on click
+						(
+							View Record   	   
+    					)
+						on right click
+						(
+							Edit   	   
+							Delete   	   
+							Duplicate   	   
+							Print   	   
+							View Record   	   
+    					)
+     				)
+				)
+
+				detailview
+				(
+					layout
+					(
+		 				type = 1
+						datablock1
+						(
+							layout type = -2
+							fields
+							(
+								Customer_Name as "Customer Name"
+								Contact_Date as "Contact Date"
+								Interaction_Type as "Interaction Type"
+								Opportunity_Stage as "Opportunity Stage"
+								Deal_Value as "Deal Value ($)"
+								Issue_Category as "Issue Category"
+								Ticket_Status as "Ticket Status"
+								Account_Manager as "Account Manager"
+								Last_Purchase_Date as "Last Purchase Date"
+								Product_Interest as "Product Interest"
+								Notes
+							)
+						)
+					)
+					menu
+    				(
+    	 				header
+    	 				(
+    		 				Edit 
+    		 				Duplicate 
+    		 				Print 
+    		 				Delete 
+    	 				)
+    				)
+				)
+			}
+		
+}

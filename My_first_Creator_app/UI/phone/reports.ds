@@ -1,0 +1,96 @@
+reports
+{
+
+			report All_Leads_Status
+			{
+				quickview
+				(
+					layout
+					(
+		 				type = 12
+						datablock1
+						(
+			 				display type = auto
+							layout type = 35
+							fields
+							(
+								Customer_Name as "Customer Name"
+								Product_Interest as "Product Interest"
+							)
+						)
+					)
+					menu
+    				(
+    	 				header
+    	 				(
+    		 				Edit 
+    		 				Duplicate 
+    		 				Delete 
+    		 				Add 
+    		 				Print 
+    		 				Import 
+    		 				Export 
+    	 				)
+						record
+						(
+							Edit   	   
+							Duplicate   	   
+							Print   	   
+							Delete   	   
+    					)
+    				)
+    				action
+    				(
+						on tap
+						(
+							View Record   	   
+    					)
+						on long press
+						(
+							Edit   	   
+							Delete   	   
+							Duplicate   	   
+							Print   	   
+							View Record   	   
+    					)
+     				)
+				)
+
+				detailview
+				(
+					layout
+					(
+		 				type = 1
+						datablock1
+						(
+							layout type = -2
+							fields
+							(
+								Customer_Name as "Customer Name"
+								Contact_Date as "Contact Date"
+								Interaction_Type as "Interaction Type"
+								Opportunity_Stage as "Opportunity Stage"
+								Deal_Value as "Deal Value ($)"
+								Issue_Category as "Issue Category"
+								Ticket_Status as "Ticket Status"
+								Account_Manager as "Account Manager"
+								Last_Purchase_Date as "Last Purchase Date"
+								Product_Interest as "Product Interest"
+								Notes
+							)
+						)
+					)
+					menu
+    				(
+    	 				header
+    	 				(
+    		 				Edit 
+    		 				Duplicate 
+    		 				Print 
+    		 				Delete 
+    	 				)
+    				)
+				)
+			}
+		
+}

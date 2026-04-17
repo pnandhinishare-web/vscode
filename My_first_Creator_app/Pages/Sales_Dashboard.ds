@@ -1,0 +1,38 @@
+<page linkname = "Sales_Dashboard" displayname = "Sales Dashboard"/>
+<content>
+<zml>
+  <layout>
+    <row>
+      <column width='100%'>
+        <file name:Panel_1.ds/>
+      </column>
+    </row>
+    <row>
+      <column width='34%'>
+        <file name:Panel_1.ds/>
+      </column>
+      <column width='34%'>
+        <file name:Panel_1.ds/>
+      </column>
+      <column width='32%'>
+        <file name:Panel_1.ds/>
+      </column>
+    </row>
+    <row>
+      <column width='68%'>
+        <chart elementName='Chart 1' type='Funnel' bgColor='rgb(255, 255, 255)' theme='theme4' legendPos='center.bottom' heightType='auto' heightValue='300px' appLinkName='thisapp' formLinkName='Add_New_Lead' xfield='Opportunity_Stage' yfields='count:Opportunity_Stage' /> </column>
+      <column width='32%'>
+        <chart elementName='Chart' type='Pie' bgColor='rgb(255, 255, 255)' theme='theme4' legendPos='center.bottom' heightType='auto' heightValue='300px' appLinkName='thisapp' formLinkName='Add_New_Lead' xfield='Interaction_Type' yfields='count:Interaction_Type' /> </column>
+    </row>
+    <row>
+      <column width='100%'>
+        <file name:Report.ds/> </column>
+    </row>
+    <row>
+      <column width='100%'>
+        <file name:Panel_1.ds/>
+      </column>
+    </row>
+  </layout>
+</zml>
+</content>

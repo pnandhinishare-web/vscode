@@ -1,0 +1,65 @@
+kanban All_Leads_Status
+{
+
+			displayName = "All Leads Status"
+			show all rows from Add_New_Lead    
+			(
+				Customer_Name  as "Customer Name"
+	 			(
+	      			displayformat = [first_name+""+prefix+""+last_name+""+suffix]
+	 			)
+				Contact_Date as "Contact Date"
+				Interaction_Type as "Interaction Type"
+				Opportunity_Stage as "Opportunity Stage"
+				Deal_Value as "Deal Value ($)"
+				Issue_Category as "Issue Category"
+				Ticket_Status as "Ticket Status"
+				Account_Manager  as "Account Manager"
+	 			(
+	      			displayformat = [first_name+""+prefix+""+last_name+""+suffix]
+	 			)
+				Last_Purchase_Date as "Last Purchase Date"
+				Product_Interest as "Product Interest"
+				Notes
+			)
+			options
+			(
+	 			display field = Opportunity_Stage
+				sort order  = custom
+				record count  = enable
+	 		)
+			conditional formatting
+			(
+				"Closed Won"
+				{
+				condition = (Opportunity_Stage == "Closed Won")
+				fields = [Opportunity_Stage]
+				format = "color:#ffffff;background-color:#1bbc9b;"
+				}
+				"Closed Lost"
+				{
+				condition = (Opportunity_Stage == "Closed Lost")
+				fields = [Opportunity_Stage]
+				format = "color:#ffffff;background-color:#e84c3d;"
+				}
+				"Discovery"
+				{
+				condition = (Opportunity_Stage == "Discovery")
+				fields = [Opportunity_Stage]
+				format = "color:#ffffff;background-color:#3598db;"
+				}
+				"Negotiation"
+				{
+				condition = (Opportunity_Stage == "Negotiation")
+				fields = [Opportunity_Stage]
+				format = "color:#ffffff;background-color:#107c91;"
+				}
+				"Proposal"
+				{
+				condition = (Opportunity_Stage == "Proposal")
+				fields = [Opportunity_Stage]
+				format = "color:##000000;background-color:#f1c40f;"
+				}
+			)
+		
+}
